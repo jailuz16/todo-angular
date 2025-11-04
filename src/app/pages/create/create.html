@@ -1,0 +1,23 @@
+<section>
+  <div class="container mt-3">
+    <form #formTodo='ngForm' (ngSubmit)="enviar()">
+      <div class="mb-3">
+        <label for="title" class="form-label">Titulo</label>
+        <input type="text" id="title" name="title" class="form-control" [(ngModel)]="todo.title">
+      </div>
+      <div class="mb-3">
+        <label for="description" class="form-label">Descripcion</label>
+        <textarea class="form-control" name="description" placeholder="De que trata la tarea..." id="description" [(ngModel)]="todo.description"></textarea>
+      </div>
+      <div class="mb-3">
+        <label for="priority" class="form-label">Prioridad</label>
+        <input type="number" name="priority" class="form-control" id="priority" [(ngModel)]="todo.priority">
+      </div>
+      <div class="mb-3">
+        <label for="createAd" class="form-label">Fecha de Creacion</label>
+        <input type="date" name="createAd" class="form-control" id="createAd" [(ngModel)]="todo.createdAt">
+      </div>
+      <button type="submit" class="btn btn-primary">Crear Tarea</button>
+    </form>
+  </div>
+</section>

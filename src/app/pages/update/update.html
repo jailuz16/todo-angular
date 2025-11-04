@@ -1,0 +1,28 @@
+<section>
+  <div class="container mt-3">
+    <form #formTodo='ngForm' (ngSubmit)="enviar()">
+      <input [value]="data.id"  type=hidden name="id" class="form-control" id="id" [(ngModel)]="data.id">
+      <div class="mb-3">
+        <label for="title" class="form-label">Titulo</label>
+        <input [value]="data.title" type=text id="title" name="title" class="form-control" [(ngModel)]="data.title">
+      </div>
+      <div class="mb-3">
+        <label for="description" class="form-label">Descripcion</label>
+        <textarea [value]="data.description" [(ngModel)]="data.description" class="form-control" name="description" placeholder="De que trata la tarea..."></textarea>
+      </div>
+      <div class="mb-3">
+        <label for="priority" class="form-label">Prioridad</label>
+        <input [value]="data.priority" [(ngModel)]="data.priority" type=number name="priority" class="form-control" id="priority">
+      </div>
+      <div class="mb-3">
+        <label for="isCompleted" class="form-label">¿Completado?</label>
+        <input [(ngModel)]="data.isCompleted" class="ms-3" type="checkbox" name="isCompleted" id="isCompleted">
+      </div>
+      <div class="mb-3">
+        <label for="updateAd" class="form-label">Fecha de Actualizacion</label>
+        <input [value]="data.updatedAt" [(ngModel)]="data.updatedAt" type="date" name="createAd" class="form-control" id="createAd">
+      </div>
+      <button type="submit" class="btn btn-primary">Actualizar Tarea</button>
+    </form>
+  </div>
+</section>
